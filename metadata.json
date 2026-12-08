@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Blast",
+  "description": "Mobile-first Bubble Shooter arcade game with 10,000 levels, Fireball and Bomb power-ups, synthesized Web Audio SFX, and Play-ready WebView wrapper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
